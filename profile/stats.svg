@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Mohamed Amine &#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 224</desc>
+        <desc id="descId">Total Stars Earned: 225</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 145.99442173981103;
+        stroke-dashoffset: 145.9388306289313;
       }
     }
   
@@ -144,7 +144,7 @@
         x="174.01"
         y="12.5"
         data-testid="stars"
-      >224</text>
+      >225</text>
     </g>
   </g>
     </svg>
